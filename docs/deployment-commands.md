@@ -194,7 +194,7 @@ pip install mysql-connector-python
 **Explanation**
 
 - `pip install flask` – Installs Flask to build the web application.
-- `pip install mysql-connector-python` – Installs the Python library used to connect Flask with the MySQL database.</Writing
+- `pip install mysql-connector-python` – Installs the Python library used to connect Flask with the MySQL database.
 
 ---
 
